@@ -1,161 +1,42 @@
-<!--
-  GitHub Profile README (HTML)
-  Paste into: /README.md in a repo named your GitHub username
--->
-
 <div align="center">
-
-  <!-- Top hero -->
-  <h1 style="margin-bottom: 6px;">Hey, I’m Cade 👋</h1>
-  <p style="margin-top: 0; max-width: 720px;">
-    UofT CS (AI + Math) • Building ambitious products • ML • Game dev + systems-minded
-  </p>
-
-  <!-- Typing animation (SVG service) -->
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=900&color=2F81F7&center=true&vCenter=true&width=780&lines=AI+%26+ML+Engineer-in-training;Quant+Research+%2F+Trading+ML+Projects;SwiftUI+iOS+Builder+%7C+Python+%7C+Data+%26+Proofs;I+like+clean+UX+and+hard+problems"
-    alt="Typing SVG"
-  />
-
-  <!-- Animated divider -->
-  <div style="height: 14px;"></div>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F81F7,100:9B59B6&height=2&section=header" alt="divider" />
-
-  <!-- Quick badges -->
-  <div style="height: 12px;"></div>
+  <h1>Hey, I’m Cade McNelly 👋</h1>
+  <p><strong>Full-stack engineer · Avionics software engineer at UTSTAR · CS + Statistics at UofT</strong></p>
+  <p>I build from the interface down to the hardware. I like figuring out why a system works, where it can fail, and how to test it under the conditions it will actually face.</p>
   <p>
-    <img alt="UofT" src="https://img.shields.io/badge/UofT-St.%20George-002E5D?style=for-the-badge" />
-    <img alt="CS" src="https://img.shields.io/badge/CS%20HBSc-Specialist-2F81F7?style=for-the-badge" />
-    <img alt="AI" src="https://img.shields.io/badge/Focus-AI%20%2B%20Math-9B59B6?style=for-the-badge" />
+    <a href="https://cademcnelly.com/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" /></a>
+    <a href="https://cademcnelly.com/featured-projects"><img alt="All projects" src="https://img.shields.io/badge/All_projects-4338CA?style=for-the-badge" /></a>
+    <a href="https://www.linkedin.com/in/cademcnelly/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+    <a href="mailto:cademcnelly@outlook.com"><img alt="Email" src="https://img.shields.io/badge/Email-334155?style=for-the-badge" /></a>
   </p>
-
-  <!-- Links -->
-  <div style="height: 6px;"></div>
-  <div>
-    <a class="pill" href="https://www.linkedin.com/cademcnelly/" target="_blank" rel="noreferrer"><b>LinkedIn</b> ↗</a>
-    <a class="pill" href="https://cademcnelly.com/" target="_blank" rel="noreferrer"><b>Portfolio</b> ↗</a>
-    <a class="pill" href="mailto:cademcnelly@outlook.com"><b>Email</b> ✉️</a>
-  </div>
-
-  <div style="height: 18px;"></div>
-
-  <!-- About + What I'm building -->
-  <div class="grid">
-    <div class="card" align="left">
-      <h2 style="margin-top: 0;">🧠 About</h2>
-      <p class="muted small" style="margin-bottom: 10px;">
-        I build products that combine <b>strong math</b>, <b>clean UX</b>, and <b>practical ML</b>.
-        I care about correctness (proofs), performance (systems), and polish (UI).
-      </p>
-      <ul class="small">
-        <li><b>Core interests:</b> ML/AI, quant research, game dev, algorithms, data pipelines</li>
-        <li><b>Strengths:</b> fast iteration, rigorous thinking, and shipping clean interfaces</li>
-        <li><b>Currently:</b> building an iOS productivity + planning app with an AI assistant</li>
-      </ul>
-      <p class="mono muted small" style="margin: 0;">
-        “Make it correct. Make it fast. Make it beautiful.”
-      </p>
-    </div>
-
-  <div class="card" align="left">
-      <h2 style="margin-top: 0;">⚙️ Focus Areas</h2>
-      <p class="muted small" style="margin-bottom: 10px;">
-        A few areas I like going deep on:
-      </p>
-      <ul class="small">
-        <li><b>Machine Learning Engineering:</b> training loops, evaluation, feature pipelines, experiment tracking</li>
-        <li><b>Quant/Finance:</b> signals, backtesting hygiene, robust validation, risk controls</li>
-        <li><b>Math and Stats:</b> real analysis intuition, linear algebra, probability foundations</li>
-        <li><b>UI:</b> SwiftUI patterns, performance, “feels right” interactions</li>
-      </ul>
-    </div>
-  </div>
-
-  <div style="height: 18px;"></div>
-
-  <!-- Tech stack -->
-  <div class="card" style="max-width: 980px;" align="left">
-    <h2 style="margin-top: 0;">🧰 Tech Stack</h2>
-    <p class="muted small" style="margin-top: 0;">
-      Tools I reach for often:
-    </p>
-
-  <p>
-      <img alt="Python" src="https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python" />
-      <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-111?style=for-the-badge&logo=pytorch" />
-      <img alt="NumPy" src="https://img.shields.io/badge/NumPy-111?style=for-the-badge&logo=numpy" />
-      <img alt="Pandas" src="https://img.shields.io/badge/Pandas-111?style=for-the-badge&logo=pandas" />
-      <img alt="Swift" src="https://img.shields.io/badge/Swift-111?style=for-the-badge&logo=swift" />
-      <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-111?style=for-the-badge&logo=apple" />
-      <img alt="Firebase" src="https://img.shields.io/badge/Firebase-111?style=for-the-badge&logo=firebase" />
-    </p>
-
-  <p>
-      <img alt="Git" src="https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git" />
-      <img alt="Linux" src="https://img.shields.io/badge/Linux-111?style=for-the-badge&logo=linux" />
-      <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-111?style=for-the-badge&logo=c%2B%2B" />
-      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111?style=for-the-badge&logo=typescript" />
-    </p>
-  </div>
-
-
-  <!-- Featured projects (edit these) -->
-  <div class="card" style="max-width: 980px;" align="left">
-    <h2 style="margin-top: 0;">✨ Featured Work</h2>
-
-  <div class="grid">
-      <div class="card" align="left">
-        <h3 style="margin-top: 0;">📱 NuYu (iOS Productivity + AI)</h3>
-        <p class="muted small">
-          Day planning + workouts + meals + study tracking, wrapped in a clean SwiftUI UX and an AI helper.
-        </p>
-        <p class="mono small">
-          Swift • SwiftUI • Firebase • Data modeling • UX polish
-        </p>
-      </div>
-
-  <div class="card" align="left">
-        <h3 style="margin-top: 0;">📊 Quant Trading ML Project</h3>
-        <p class="muted small">
-          Research pipeline: data → signals → backtests → model evaluation with strong validation hygiene.
-        </p>
-        <p class="mono small">
-          Python • PyTorch • Pandas • Time series • Evaluation
-        </p>
-      </div>
-
-  <div class="card" align="left">
-        <h3 style="margin-top: 0;">🎮 Game / Engine Experiments</h3>
-        <p class="muted small">
-          Systems + algorithms + rendering/UX experiments. I like building “small but real” engines.
-        </p>
-        <p class="mono small">
-          C++ • Python • Algorithms • Tools
-        </p>
-      </div>
-
-  <div class="card" align="left">
-        <h3 style="margin-top: 0;">🧮 Math + Proof Notes</h3>
-        <p class="muted small">
-          Real analysis & calculus with proofs—turning intuition into clean, checkable arguments.
-        </p>
-        <p class="mono small">
-          LaTeX • Proofs • Riemann integrals • Convergence
-        </p>
-      </div>
-    </div>
-  </div>
-
-  <div style="height: 18px;"></div>
-
-  <!-- Footer wave -->
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:9B59B6&height=120&section=footer"
-    alt="footer"
-  />
-
-  <p class="muted small" style="margin-top: 6px;">
-    If you want to collaborate, reach out — I love building things that actually ship.
-  </p>
-
 </div>
+
+---
+
+## 🧭 About me
+
+I’m pursuing a **Computer Science Specialist** and **Statistics Major** at the University of Toronto, with interests in AI and game development and a Focus in Technology Leadership. I’m working toward research at the intersection of statistics and machine learning, especially problems where real-world data makes evaluation hard.
+
+On **UTSTAR**, I develop embedded software and multi-sensor telemetry for the University of Toronto’s student aerospace team. Working with noisy sensors and strict timing requirements has made me pay closer attention to failure modes, defensive testing, and logs that help explain what happened after a run.
+
+## ✨ Featured work
+
+| Project | What I worked on | Stack |
+| --- | --- | --- |
+| [ReCall](https://cademcnelly.com/projects/recall) | Built document-grounded accuracy scoring for support calls and integrated it with sentiment tracking and AI replay practice in the team’s app. | TypeScript, React, Firebase, RAG |
+| [Quantyze](https://cademcnelly.com/projects/quantyze) | Built a neural-network research project that uses raw order-book data to forecast short-term price movement. | Python, PyTorch, pandas |
+| [NexaCare](https://cademcnelly.com/projects/nexacare) | Built a frontend that makes healthcare benefits and coverage easier to navigate. | React, TypeScript, REST |
+| [NuYu](https://cademcnelly.com/projects/nuyu) | Built a native iOS app for habit tracking and focus sessions, with local persistence. | Swift, SwiftUI |
+| [3D Engine](https://cademcnelly.com/projects/engine) | Implemented model, view, and projection transforms, camera controls, and lighting to learn how the graphics pipeline works. | JavaScript, p5.js, WebGL |
+| [Magical Drop](https://cademcnelly.com/projects/magical-drop) | Co-built a puzzle game in assembly with a bitmap display and no game engine. | MIPS assembly |
+
+More from the portfolio: [UTSTAR avionics](https://cademcnelly.com/projects/utstar), [Advocate](https://cademcnelly.com/projects/advocate), and [Asteroids](https://cademcnelly.com/projects/asteroids).
+
+## 🛠️ Tools I reach for
+
+- **Web and mobile:** TypeScript, React, Next.js, Node.js, Flask, SwiftUI, Firebase, Supabase
+- **Data and ML:** Python, PyTorch, pandas, NumPy
+- **Systems and graphics:** Embedded C, C++, Java, MIPS assembly, WebGL, OpenGL, Git
+
+## 🥋 Outside my projects
+
+I’m a technical writer at **UTMIST** and a black belt instructor in **Kyokushin karate**. Teaching has shaped how I debug: break a complex skill or system into steps, then figure out exactly which step is failing.
